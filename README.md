@@ -8,11 +8,13 @@ ORCID: [0009-0004-1743-1701](https://orcid.org/0009-0004-1743-1701) · LinkedIn:
 
 ## Selected research
 
+- [How many additions does 3×3 matrix multiplication need?](https://github.com/Crazykimwipe/rank23-addition-lower-bound) Every rank-23 binary formula needs at least 44 additions in standard coordinates. A 55-addition construction is known.
+- [The two-row ladder](https://github.com/Crazykimwipe/two-row-ladder-target-ramsey) Its target Ramsey number divided by the number of columns tends to √10.
 - [What survives a missing ZIP sector?](https://doi.org/10.5281/zenodo.24745595) Which spreadsheet values and source lines can an examiner certify after data loss?
 - [Non-overlapping codes](https://doi.org/10.5281/zenodo.24688724) A construction for every sufficiently large length and exact alphabet thresholds.
 - [Two-bit correction for ZIP files](https://doi.org/10.5281/zenodo.24725089) A same-size construction that protects eligible archives before damage occurs.
 
-[All 15 works, with current manuscripts and version-specific citations](https://github.com/Crazykimwipe/finite-math-results)
+[Research index, with current manuscripts and version-specific citations](https://github.com/Crazykimwipe/finite-math-results)
 
 ## Method
 
