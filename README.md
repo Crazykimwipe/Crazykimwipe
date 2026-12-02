@@ -16,6 +16,8 @@ ORCID: [0009-0004-1743-1701](https://orcid.org/0009-0004-1743-1701) · LinkedIn:
 
 [Research index, with current manuscripts and version-specific citations](https://github.com/Crazykimwipe/finite-math-results)
 
+[Research drafts and tools](https://github.com/Crazykimwipe/reproducible-research-notes) · Matrix multiplication certificates, changed-line coverage and patch comparison.
+
 ## Method
 
 Computational research conducted with AI assistance, disclosed per repository. Claims are only published with reproducible code, exact certificates, or formal (Lean) proofs that a third party can re-run.
